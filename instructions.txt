@@ -1,0 +1,31 @@
+Design a scalable pipeline for processing continuous glucose monitoring (CGM) data from 100,000+ patients using PyTorch for anomaly detection.
+
+Goal: anomaly detection
+
+Features:
+- 1M data points should be able to be processed in < 5 seconds
+- Detection of hypoglemia with 95% sensitivity
+- Handle 20% missing data gracefully
+- Scale to parallel processing
+
+In this test:
+
+1. Implement a pipeline that calculates per-patient:
+   - Time in Range (TIR, TBR, TAR): percentage of time a patient spends in different glucose zones
+   - Glycemic variability metrics
+   - Event detection and classification
+
+2. Identify which patients have:
+   - Dawn phenomenon
+   - Nocturnal hypoglycemia patterns
+   - Poor sensor reliability
+
+3. Build an ML model to:
+   - Predict hypoglycemic events 30 minutes ahead
+   - Detect sensor malfunctions
+   - Classify patient control levels
+
+4. Handle data quality issues:
+   - Impute missing values appropriately
+   - Detect and flag anomalous readings
+   - Calculate confidence scores
