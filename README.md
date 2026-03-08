@@ -17,7 +17,7 @@ ___
 1. **Clone the repo** 
 
 ```bash
-git clone 
+git clone https://github.com/nstene/cgm_analysis.git
 ```
 
 2. **Set up virtual environment**
